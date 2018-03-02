@@ -1,3 +1,21 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+
+* Skapat öppettiders sida
+* Skapat om oss sida
+* Skapat tips sida 
+* Gjort knappar och länkat dem
+* Gjort klart hemsidan
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hålla koll på min html-kod och min css-kod och även hur man felsöker i VS code på ett enkelt sätt. Det som var svårt var att fatta att något var fel med min kod för att lösa mina problem.
+
+## Vad ska jag göra nästa gång?
+
+Se till att min hemsida är inlämnad och möjligtvis anpassad för datorer också. 
+
 # 2018-02-01
 
 ## Vad har jag gjort idag?
